@@ -14,6 +14,16 @@
 
 ---
 
+## 🦾 Robotics & Humanoid Simulation
+
+- 🎯 **Primary Aim — Vision Accelerator IP + MDP for T800** — integrate our **Vision Accelerator IP** and **Markov Decision Process (MDP)** to detect and remove obstructions in T800 humanoid simulations.
+- 🤖 **ROS 2 & T800 Simulations** — test T800 humanoid simulations with **ROS 2**, Gazebo, and lightweight ROS 2 + Python setups as fast proofs of concept.
+- 🦿 **HarmonyOS, ROS 2 & Humanoid Vision** — explore how a humanoid robot (e.g., T800) uses computer vision to detect objects from a live camera feed, combining FreeRTOS and simulators.
+- 📄 **Research, FPGA & Career Milestones** — deliver **6 research papers**, **FPGA implementations** of the accelerator & MDP pipeline, and a **resume update**.
+- 🔗 **Shortcut Links** — [T800 Robot Simulator (Google Search)][t800-search] · [Google AI Mode — T800 Notes][t800-ai-notes]
+
+---
+
 ## 🖥️ Computer Architecture, RTL & Simulation
 
 - ⚡ **RISC-V & Chipyard Integration** — integrate LCD & keyboard into Chipyard RISC-V (starting from Cortex-M0), explore new custom RISC-V instructions, and optimize Chipyard-dumped SoCs for ARM or real-time RISC-V.
@@ -53,13 +63,6 @@
 - 🐧 **Embedded Linux, Zephyr & PetaLinux** — explore Embedded Linux and Zephyr on QEMU, plus Xilinx PetaLinux + QEMU.
 - 🔩 **Device Driver Development** — write Windows device drivers with WinDbg and Linux device drivers with GDB.
 - 🤖 **Android OS & iOS** — set up an Android OS environment and explore iOS development with a starter project.
-
----
-
-## 🦾 Robotics & Humanoid Simulation
-
-- 🦿 **HarmonyOS, ROS & Humanoids** — explore how a humanoid robot (e.g., T800) uses computer vision to detect objects from a live camera feed, combining FreeRTOS and simulators.
-- 🏛️ **T800, ROS & Gazebo** — test the T800 humanoid simulator, ROS + Gazebo setups, and lightweight ROS + Python simulations as fast proofs of concept.
 
 ---
 
@@ -116,3 +119,6 @@
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="docs/figures/china_flag_download_now.gif" alt="Git Download Now" width="320" />
 </p>
+
+[t800-search]: https://www.google.com/search?smstk=Chg2OHZEdWc0YnorOE9JUTJHdUFUZ0p3ST0QARgAKAA%3D&smstidx=7&q=t800+robot+simulator&udm=50&csuir=1&aep=34&kgs=205bd33b6695119f&shem=agpl%2Caiolsbe%2Casdpe%2Casple%2Cepsd1%2Crimspwouoe&shndl=37&shmd=H4sIAAAAAAAA_3XOPUoEQRAFYNZINhHEyKgwEQSnZxMRMRTEzBs0NdO13aXTVUN3zc6a7bFMvICncv2LxKjgwfdeLd8Olk_3qgG6yaBHgQfI-EyAECgrmH5dqVbQCFggv8BjuoMNbxCaBhgy7ZWu1wMLfaM5cZ9gVjk3EKKwZ0ZFyOD0NpmN9ca5eZ6bWA2N-6bX7Cph6dPlWDSrQ86-JizkLU25E-ShGSWeHf_qqBoHapDdxYldty0U7dSgcp4GNC3b3dFu8Xr4vvD_7XHGSNV1BSWwxJ_G6GPBwCTmVts_md97CViCX121Yfx86QMNNhqZQAEAAA&shmds=v1_Ac3VAozwU-80iMzx3HcVH0YFy9upF9xJd7Kk13E98JOfnjNbhg&source=sh%2Fx%2Faim%2Fm1%2F4
+[t800-ai-notes]: https://share.google/aimode/Q0XTR9wM83S0N1ihq
